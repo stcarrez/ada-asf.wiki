@@ -11,7 +11,7 @@ ASF provides a security framework which allows to protect web pages according to
 some security policy.  This framework allows users to authenticate by using
 [OpenID Authentication 2.0](http://openid.net/specs/openid-authentication-2_0.html).
 
-[http://ada-asf.googlecode.com/svn/wiki/ada-server-faces.png]
+[[images/ada-server-faces.png]]
 
 This project relies on:
 
